@@ -2,6 +2,9 @@
 
 Browser UI for the Sealbook vault.
 
+> [!IMPORTANT]
+> WARNING: This client is being retired, migrate to sealbook-desktop or sealbook-android.
+
 ![](Overview.png)
 
 > [!IMPORTANT]
